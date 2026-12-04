@@ -18,7 +18,7 @@ def add_expense():
 
 def main():
     while True:
-        print("\n===== SUIVI DES DÉPENSES =====")
+        print("\n===== SMART EXPENSE TRACKER =====")
         print("1. Ajouter une dépense")
         print("2. Afficher les dépenses")
         print("3. Afficher le total")
