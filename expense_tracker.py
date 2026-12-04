@@ -41,7 +41,7 @@ def add_expense():
 
 def main():
     while True:
-        print("\n===== PERSONAL BUDGET MANAGER ======")
+        print("\n===== smart personnal expense tracker ======")
         print("1. Ajouter une dépense")
         print("2. Afficher les dépenses")
         print("3. Afficher le total")
